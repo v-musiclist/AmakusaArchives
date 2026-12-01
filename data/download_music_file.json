@@ -19814,5 +19814,42 @@
 				"exception_joy": false
 			}
 		]
+	},
+	{
+		"live_id": "L169",
+		"songs": [
+			{
+				"song_id": "S001",
+				"title": "セカイ",
+				"singer": "初音ミク",
+				"lyrics_composition": "DECO*27,堀江晶太(kemu)",
+				"url": "https://youtu.be/UsT2160mO04&t=259s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S002",
+				"title": "踊",
+				"singer": "Ado",
+				"lyrics_composition": "DECO*27,Giga,ギガP,TeddyLoid",
+				"url": "https://youtu.be/UsT2160mO04&t=782s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S003",
+				"title": "ルミナス - Luminous",
+				"singer": "アイナ・ジ・エンド",
+				"lyrics_composition": "アイナ・ジ・エンド,Shin Sakiura",
+				"url": "https://youtu.be/UsT2160mO04&t=1008s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S004",
+				"title": "みらくるぷりんせす",
+				"singer": "天草フラン",
+				"lyrics_composition": "めろくる",
+				"url": "https://youtu.be/UsT2160mO04&t=1513s",
+				"exception_joy": false
+			}
+		]
 	}
 ]

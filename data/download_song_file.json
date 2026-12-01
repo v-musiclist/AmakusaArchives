@@ -993,11 +993,11 @@
 		"song_title": "踊",
 		"singer_name": "Ado",
 		"lyrics_composition_name": "DECO*27,Giga,ギガP,TeddyLoid",
-		"find_char": "おど\n夜光音楽 ボカロP 5min. テーマソング\n \n 踊 \n Ado \n DECO*27,Giga,ギガP,TeddyLoid \n ",
-		"sing_count": 10,
-		"sing_url": "https://youtu.be/O2yS3hbMZ8g&t=6794s",
+		"find_char": "おど\n夜光音楽 ボカロP 5min. テーマソング\n \n 踊 \n Ado \n DECO*27,Giga,ギガP,TeddyLoid \n JOY",
+		"sing_count": 11,
+		"sing_url": "https://youtu.be/UsT2160mO04&t=782s",
 		"used_find_song": "https://www.youtube.com/@uta-cha-oh/search?query=踊",
-		"sing_day": "26年06月08日",
+		"sing_day": "26年12月01日",
 		"song_lyrics": "https://www.uta-net.com/song/301298/"
 	},
 	{
@@ -2952,10 +2952,10 @@
 		"singer_name": "初音ミク",
 		"lyrics_composition_name": "DECO*27,堀江晶太(kemu)",
 		"find_char": "せかい\nプロジェクトセカイ カラフルステージ！ feat. 初音ミク プロセカ\nテーマソング\n \n セカイ \n 初音ミク \n DECO*27,堀江晶太(kemu) \n JOY",
-		"sing_count": 1,
-		"sing_url": "https://youtu.be/jtecxhYwpzo&t=414s",
+		"sing_count": 2,
+		"sing_url": "https://youtu.be/UsT2160mO04&t=259s",
 		"used_find_song": "https://www.youtube.com/@uta-cha-oh/search?query=セカイ",
-		"sing_day": "26年10月29日",
+		"sing_day": "26年12月01日",
 		"song_lyrics": "https://w.atwiki.jp/hmiku/pages/41736.html"
 	},
 	{
@@ -5536,11 +5536,11 @@
 		"song_title": "みらくるぷりんせす",
 		"singer_name": "天草フラン",
 		"lyrics_composition_name": "めろくる",
-		"find_char": "みらくるぷりんせす\n天草フラン 4thオリジナルソング\n \n みらくるぷりんせす \n 天草フラン \n めろくる \n ",
-		"sing_count": 5,
-		"sing_url": "https://youtu.be/zx1LrOkk2mI&t=7721s",
+		"find_char": "みらくるぷりんせす\n天草フラン 4thオリジナルソング\n \n みらくるぷりんせす \n 天草フラン \n めろくる \n JOY",
+		"sing_count": 6,
+		"sing_url": "https://youtu.be/UsT2160mO04&t=1513s",
 		"used_find_song": "https://www.youtube.com/@uta-cha-oh/search?query=みらくるぷりんせす",
-		"sing_day": "26年07月17日",
+		"sing_day": "26年12月01日",
 		"song_lyrics": "NULL"
 	},
 	{
@@ -6345,6 +6345,17 @@
 		"used_find_song": "https://www.youtube.com/@uta-cha-oh/search?query=ルカルカ★ナイトフィーバー",
 		"sing_day": "26年08月07日",
 		"song_lyrics": "https://w.atwiki.jp/hmiku/pages/4251.html"
+	},
+	{
+		"song_title": "ルミナス - Luminous",
+		"singer_name": "アイナ・ジ・エンド",
+		"lyrics_composition_name": "アイナ・ジ・エンド,Shin Sakiura",
+		"find_char": "るみなす\nONE PIECE ワンピース\nエンディングテーマ\n \n ルミナス - Luminous \n アイナ・ジ・エンド \n アイナ・ジ・エンド,Shin Sakiura \n JOY",
+		"sing_count": 1,
+		"sing_url": "https://youtu.be/UsT2160mO04&t=1008s",
+		"used_find_song": "https://www.youtube.com/@uta-cha-oh/search?query=ルミナス",
+		"sing_day": "26年12月01日",
+		"song_lyrics": "https://www.uta-net.com/song/390651/"
 	},
 	{
 		"song_title": "瑠璃色金魚と花菖蒲",
