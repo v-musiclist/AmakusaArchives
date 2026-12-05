@@ -19851,5 +19851,42 @@
 				"exception_joy": false
 			}
 		]
+	},
+	{
+		"live_id": "L170",
+		"songs": [
+			{
+				"song_id": "S001",
+				"title": "ゆめじゃないよ",
+				"singer": "天草フラン",
+				"lyrics_composition": "せちょむ",
+				"url": "https://youtu.be/_Pdfdr2mSM4&t=311s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S002",
+				"title": "夢のマニュアル",
+				"singer": "CHERRYBLOSSOM",
+				"lyrics_composition": "ＭＥＥＫＯ,83",
+				"url": "https://youtu.be/_Pdfdr2mSM4&t=883s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S003",
+				"title": "夢想歌",
+				"singer": "Suara",
+				"lyrics_composition": "須谷尚子,衣笠道雄",
+				"url": "https://youtu.be/_Pdfdr2mSM4&t=1203s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S004",
+				"title": "ゆめみるプリマドンナ",
+				"singer": "CUTIE STREET",
+				"lyrics_composition": "Orca,塩谷大貴",
+				"url": "https://youtu.be/_Pdfdr2mSM4&t=1544s",
+				"exception_joy": false
+			}
+		]
 	}
 ]
