@@ -737,6 +737,17 @@
 		"song_lyrics": "https://www.uta-net.com/song/99271/"
 	},
 	{
+		"song_title": "ウタカタララバイ",
+		"singer_name": "Ado",
+		"lyrics_composition_name": "FAKE TYPE.",
+		"find_char": "うたかたららばい\nONE PIECE FILM RED\nワンピース 劇中歌\n \n ウタカタララバイ \n Ado \n FAKE TYPE. \n JOY",
+		"sing_count": 1,
+		"sing_url": "https://youtu.be/TbRAAWdvr5g&t=1848s",
+		"used_find_song": "https://www.youtube.com/@uta-cha-oh/search?query=ウタカタララバイ",
+		"sing_day": "26年12月08日",
+		"song_lyrics": "https://www.uta-net.com/song/322805/"
+	},
+	{
 		"song_title": "うっせぇわ",
 		"singer_name": "Ado",
 		"lyrics_composition_name": "syudou",
@@ -927,11 +938,11 @@
 		"song_title": "推し♡好き♡しんどい",
 		"singer_name": "CANDY TUNE",
 		"lyrics_composition_name": "前山田健一,ヒャダイン",
-		"find_char": "おしすきしんどい\n \n 推し♡好き♡しんどい \n CANDY TUNE \n 前山田健一,ヒャダイン \n ",
-		"sing_count": 2,
-		"sing_url": "https://youtu.be/wSUVNBpLhKE&t=11928s",
+		"find_char": "おしすきしんどい\n \n 推し♡好き♡しんどい \n CANDY TUNE \n 前山田健一,ヒャダイン \n JOY",
+		"sing_count": 3,
+		"sing_url": "https://youtu.be/TbRAAWdvr5g&t=4505s",
 		"used_find_song": "https://www.youtube.com/@uta-cha-oh/search?query=推し♡好き♡しんどい",
-		"sing_day": "25年10月04日",
+		"sing_day": "26年12月08日",
 		"song_lyrics": "https://www.uta-net.com/song/372111/"
 	},
 	{
@@ -1191,11 +1202,11 @@
 		"song_title": "仮装狂騒曲",
 		"singer_name": "初星学園",
 		"lyrics_composition_name": "TOPHAMHAT-KYO,トップハムハット狂,DYES IWASAKI,FAKE TYPE",
-		"find_char": "かそうきょうそうきょく\n学園アイドルマスター 学マス 楽曲\n \n 仮装狂騒曲 \n 初星学園 \n TOPHAMHAT-KYO,トップハムハット狂,DYES IWASAKI,FAKE TYPE \n ",
-		"sing_count": 2,
-		"sing_url": "https://youtu.be/7vUr-dlis44&t=13374s",
+		"find_char": "かそうきょうそうきょく\n学園アイドルマスター 学マス 楽曲\n \n 仮装狂騒曲 \n 初星学園 \n TOPHAMHAT-KYO,トップハムハット狂,DYES IWASAKI,FAKE TYPE \n JOY",
+		"sing_count": 3,
+		"sing_url": "https://youtu.be/TbRAAWdvr5g&t=2313s",
 		"used_find_song": "https://www.youtube.com/@uta-cha-oh/search?query=仮装狂騒曲",
-		"sing_day": "26年01月12日",
+		"sing_day": "26年12月08日",
 		"song_lyrics": "https://www.uta-net.com/song/361346/"
 	},
 	{
@@ -2728,6 +2739,17 @@
 		"song_lyrics": "https://w.atwiki.jp/hmiku/pages/48204.html"
 	},
 	{
+		"song_title": "SWEET STEP",
+		"singer_name": "SWEET STEADY",
+		"lyrics_composition_name": "meiyo",
+		"find_char": "すうぃーとすてっぷ\n \n SWEET STEP \n SWEET STEADY \n meiyo \n JOY",
+		"sing_count": 1,
+		"sing_url": "https://youtu.be/TbRAAWdvr5g&t=1360s",
+		"used_find_song": "https://www.youtube.com/@uta-cha-oh/search?query=SWEET STEP",
+		"sing_day": "26年12月08日",
+		"song_lyrics": "https://www.uta-net.com/song/388257/"
+	},
+	{
 		"song_title": "好きになっちゃうだろう?",
 		"singer_name": "IZ*ONE",
 		"lyrics_composition_name": "秋元康,早川博隆,Belex",
@@ -3014,6 +3036,17 @@
 		"song_lyrics": "https://w.atwiki.jp/hmiku/pages/39393.html"
 	},
 	{
+		"song_title": "洗脳",
+		"singer_name": "初音ミク",
+		"lyrics_composition_name": "DECO*27",
+		"find_char": "せんのう\n \n 洗脳 \n 初音ミク \n DECO*27 \n ",
+		"sing_count": 1,
+		"sing_url": "https://youtu.be/TbRAAWdvr5g&t=3556s",
+		"used_find_song": "https://www.youtube.com/@uta-cha-oh/search?query=洗脳",
+		"sing_day": "26年12月08日",
+		"song_lyrics": "https://w.atwiki.jp/hmiku/pages/78711.html"
+	},
+	{
 		"song_title": "センパイ。",
 		"singer_name": "TrySail,HoneyWorks",
 		"lyrics_composition_name": "HoneyWorks",
@@ -3205,10 +3238,10 @@
 		"singer_name": "CHERRYBLOSSOM",
 		"lyrics_composition_name": "ＭＥＥＫＯ,83",
 		"find_char": "だいぶとぅわーるど\n家庭教師ヒットマンREBORN! リボーン\nオープニングテーマ\n復活 \n DIVE TO WORLD \n CHERRYBLOSSOM \n ＭＥＥＫＯ,83 \n JOY",
-		"sing_count": 3,
-		"sing_url": "https://youtu.be/TuriUDAkc3s&t=4701s",
+		"sing_count": 4,
+		"sing_url": "https://youtu.be/TbRAAWdvr5g&t=6523s",
 		"used_find_song": "https://www.youtube.com/@uta-cha-oh/search?query=DIVE TO WORLD",
-		"sing_day": "26年10月16日",
+		"sing_day": "26年12月08日",
 		"song_lyrics": "https://www.uta-net.com/song/59046/"
 	},
 	{
@@ -4723,10 +4756,10 @@
 		"singer_name": "初音ミク,小豆沢こはね,白石杏,東雲彰人,青柳冬弥",
 		"lyrics_composition_name": "q*Left,Giga,ギガP",
 		"find_char": "びよんどざうぇい\nプロジェクトセカイ カラフルステージ！ feat. 初音ミク プロセカ\nVivid BAD SQUAD 楽曲\n \n Beyond the way \n 初音ミク,小豆沢こはね,白石杏,東雲彰人,青柳冬弥 \n q*Left,Giga,ギガP \n JOY",
-		"sing_count": 1,
-		"sing_url": "https://youtu.be/yAA6Nh2c5hE&t=4354s",
+		"sing_count": 2,
+		"sing_url": "https://youtu.be/TbRAAWdvr5g&t=633s",
 		"used_find_song": "https://www.youtube.com/@uta-cha-oh/search?query=Beyond the way",
-		"sing_day": "26年09月29日",
+		"sing_day": "26年12月08日",
 		"song_lyrics": "https://w.atwiki.jp/hmiku/pages/57653.html"
 	},
 	{
@@ -6153,10 +6186,10 @@
 		"singer_name": "9Lana",
 		"lyrics_composition_name": "SAS,LOAR,Sho",
 		"find_char": "らせん\nBLEACH 千年血戦篇 ブリーチ 鰤\nエンディングテーマ\n \n 螺旋 \n 9Lana \n SAS,LOAR,Sho \n JOY",
-		"sing_count": 1,
-		"sing_url": "https://youtu.be/Oibkk1CZJGM&t=7423s",
+		"sing_count": 2,
+		"sing_url": "https://youtu.be/TbRAAWdvr5g&t=2944s",
 		"used_find_song": "https://www.youtube.com/@uta-cha-oh/search?query=螺旋",
-		"sing_day": "26年11月13日",
+		"sing_day": "26年12月08日",
 		"song_lyrics": "https://www.uta-net.com/song/399316/"
 	},
 	{
@@ -6185,11 +6218,11 @@
 		"song_title": "ラビットホール",
 		"singer_name": "初音ミク",
 		"lyrics_composition_name": "DECO*27",
-		"find_char": "らびっとほーる\n \n ラビットホール \n 初音ミク \n DECO*27 \n ",
-		"sing_count": 3,
-		"sing_url": "https://youtu.be/UsbVm38yh-E&t=13243s",
+		"find_char": "らびっとほーる\n \n ラビットホール \n 初音ミク \n DECO*27 \n JOY",
+		"sing_count": 4,
+		"sing_url": "https://youtu.be/TbRAAWdvr5g&t=4059s",
 		"used_find_song": "https://www.youtube.com/@uta-cha-oh/search?query=ラビットホール",
-		"sing_day": "25年02月05日",
+		"sing_day": "26年12月08日",
 		"song_lyrics": "https://w.atwiki.jp/hmiku/pages/52593.html"
 	},
 	{

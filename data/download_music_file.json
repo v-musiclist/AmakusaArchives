@@ -19888,5 +19888,82 @@
 				"exception_joy": false
 			}
 		]
+	},
+	{
+		"live_id": "L171",
+		"songs": [
+			{
+				"song_id": "S001",
+				"title": "Beyond the way",
+				"singer": "初音ミク,小豆沢こはね,白石杏,東雲彰人,青柳冬弥",
+				"lyrics_composition": "q*Left,Giga,ギガP",
+				"url": "https://youtu.be/TbRAAWdvr5g&t=633s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S002",
+				"title": "SWEET STEP",
+				"singer": "SWEET STEADY",
+				"lyrics_composition": "meiyo",
+				"url": "https://youtu.be/TbRAAWdvr5g&t=1360s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S003",
+				"title": "ウタカタララバイ",
+				"singer": "Ado",
+				"lyrics_composition": "FAKE TYPE.",
+				"url": "https://youtu.be/TbRAAWdvr5g&t=1848s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S004",
+				"title": "仮装狂騒曲",
+				"singer": "初星学園",
+				"lyrics_composition": "TOPHAMHAT-KYO,トップハムハット狂,DYES IWASAKI,FAKE TYPE",
+				"url": "https://youtu.be/TbRAAWdvr5g&t=2313s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S005",
+				"title": "螺旋",
+				"singer": "9Lana",
+				"lyrics_composition": "SAS,LOAR,Sho",
+				"url": "https://youtu.be/TbRAAWdvr5g&t=2944s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S006",
+				"title": "洗脳",
+				"singer": "初音ミク",
+				"lyrics_composition": "DECO*27",
+				"url": "https://youtu.be/TbRAAWdvr5g&t=3556s",
+				"exception_joy": true
+			},
+			{
+				"song_id": "S007",
+				"title": "ラビットホール",
+				"singer": "初音ミク",
+				"lyrics_composition": "DECO*27",
+				"url": "https://youtu.be/TbRAAWdvr5g&t=4059s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S008",
+				"title": "推し♡好き♡しんどい",
+				"singer": "CANDY TUNE",
+				"lyrics_composition": "前山田健一,ヒャダイン",
+				"url": "https://youtu.be/TbRAAWdvr5g&t=4505s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S009",
+				"title": "DIVE TO WORLD",
+				"singer": "CHERRYBLOSSOM",
+				"lyrics_composition": "ＭＥＥＫＯ,83",
+				"url": "https://youtu.be/TbRAAWdvr5g&t=6523s",
+				"exception_joy": false
+			}
+		]
 	}
 ]
