@@ -678,5 +678,13 @@
 		"video_url": "https://www.youtube.com/watch?v=14wiSV0PVqE",
 		"video_image": "https://i.ytimg.com/vi/14wiSV0PVqE/hqdefault.jpg",
 		"video_option": "通常"
+	},
+	{
+		"video_id": "V086",
+		"name": "ゆめみるプリマドンナ",
+		"video_setting": "youtube",
+		"video_url": "https://www.youtube.com/watch?v=Xkr-grmkmoY",
+		"video_image": "https://i.ytimg.com/vi/Xkr-grmkmoY/hqdefault.jpg",
+		"video_option": "通常"
 	}
 ]
