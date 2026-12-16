@@ -20074,5 +20074,114 @@
 				"exception_joy": false
 			}
 		]
+	},
+	{
+		"live_id": "L173",
+		"songs": [
+			{
+				"song_id": "S001",
+				"title": "ウィーアー!",
+				"singer": "きただにひろし",
+				"lyrics_composition": "藤林聖子,田中公平",
+				"url": "https://youtu.be/lA_xZUKs1Gk&t=661s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S002",
+				"title": "memories",
+				"singer": "大槻マキ,大槻真希",
+				"lyrics_composition": "大槻マキ,大槻真希,森純太",
+				"url": "https://youtu.be/lA_xZUKs1Gk&t=1339s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S003",
+				"title": "RUN！RUN！RUN！",
+				"singer": "大槻マキ",
+				"lyrics_composition": "大槻真希,JUN MORITA",
+				"url": "https://youtu.be/lA_xZUKs1Gk&t=1758s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S004",
+				"title": "Believe(Folder5)",
+				"singer": "Folder5",
+				"lyrics_composition": "谷穂チロル,GROOVE SURFERS",
+				"url": "https://youtu.be/lA_xZUKs1Gk&t=2144s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S005",
+				"title": "私がいるよ",
+				"singer": "TOMATO CUBE",
+				"lyrics_composition": "西村ちさと,山元全",
+				"url": "https://youtu.be/lA_xZUKs1Gk&t=2479s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S006",
+				"title": "しょうちのすけ",
+				"singer": "推定少女",
+				"lyrics_composition": "秋元康,百石元",
+				"url": "https://youtu.be/lA_xZUKs1Gk&t=3277s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S007",
+				"title": "BEFORE DAWN",
+				"singer": "AI-SACHI",
+				"lyrics_composition": "さとうみかこ,佐藤宣彦",
+				"url": "https://youtu.be/lA_xZUKs1Gk&t=3838s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S008",
+				"title": "ヒカリへ",
+				"singer": "ザ・ベイビースターズ",
+				"lyrics_composition": "田中明仁",
+				"url": "https://youtu.be/lA_xZUKs1Gk&t=4449s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S009",
+				"title": "BON VOYAGE!",
+				"singer": "Bon-Bon Blanco",
+				"lyrics_composition": "佐々木美和,大島こうすけ",
+				"url": "https://youtu.be/lA_xZUKs1Gk&t=5160s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S010",
+				"title": "ココロのちず",
+				"singer": "BOYSTYLE",
+				"lyrics_composition": "ＭＩＺＵＥ,渡辺和紀",
+				"url": "https://youtu.be/lA_xZUKs1Gk&t=6337s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S011",
+				"title": "BRAND NEW WORLD",
+				"singer": "D-51",
+				"lyrics_composition": "吉田安英,IKUMA",
+				"url": "https://youtu.be/lA_xZUKs1Gk&t=7115s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S012",
+				"title": "ルミナス - Luminous",
+				"singer": "アイナ・ジ・エンド",
+				"lyrics_composition": "アイナ・ジ・エンド,Shin Sakiura",
+				"url": "https://youtu.be/lA_xZUKs1Gk&t=7936s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S013",
+				"title": "私は最強",
+				"singer": "Ado",
+				"lyrics_composition": "大森元貴",
+				"url": "https://youtu.be/lA_xZUKs1Gk&t=8907s",
+				"exception_joy": false
+			}
+		]
 	}
 ]
