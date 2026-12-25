@@ -20183,5 +20183,90 @@
 				"exception_joy": false
 			}
 		]
+	},
+	{
+		"live_id": "L174",
+		"songs": [
+			{
+				"song_id": "S001",
+				"title": "雨とペトラ",
+				"singer": "flower",
+				"lyrics_composition": "バルーン,須田景凪",
+				"url": "https://youtu.be/RAT8CgZWR-k&t=354s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S002",
+				"title": "Snow Song Show",
+				"singer": "初音ミク",
+				"lyrics_composition": "DECO*27,ささくれP,sasakure.UK",
+				"url": "https://youtu.be/RAT8CgZWR-k&t=848s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S003",
+				"title": "メリクリ",
+				"singer": "BoA",
+				"lyrics_composition": "康珍化,原一博",
+				"url": "https://youtu.be/RAT8CgZWR-k&t=1431s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S004",
+				"title": "気まぐれロマンティック",
+				"singer": "いきものがかり",
+				"lyrics_composition": "水野良樹,山下穂尊",
+				"url": "https://youtu.be/RAT8CgZWR-k&t=1995s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S005",
+				"title": "Snow halation",
+				"singer": "μ's",
+				"lyrics_composition": "畑亜貴,山田高弘",
+				"url": "https://youtu.be/RAT8CgZWR-k&t=2564s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S006",
+				"title": "好き！雪！本気マジック",
+				"singer": "初音ミク",
+				"lyrics_composition": "Mitchie M,Tucada",
+				"url": "https://youtu.be/RAT8CgZWR-k&t=3328s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S007",
+				"title": "冬の日",
+				"singer": "桜高軽音部,放課後ティータイム",
+				"lyrics_composition": "hotaru,Tom-H@ck",
+				"url": "https://youtu.be/RAT8CgZWR-k&t=3831s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S008",
+				"title": "放課後オーバーフロウ",
+				"singer": "中島愛",
+				"lyrics_composition": "Gabriela Robin,菅野よう子",
+				"url": "https://youtu.be/RAT8CgZWR-k&t=4429s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S009",
+				"title": "初めての恋が終わる時",
+				"singer": "初音ミク",
+				"lyrics_composition": "ryo",
+				"url": "https://youtu.be/RAT8CgZWR-k&t=5172s",
+				"exception_joy": false
+			},
+			{
+				"song_id": "S010",
+				"title": "白い雪のプリンセスは",
+				"singer": "初音ミク",
+				"lyrics_composition": "のぼる↑",
+				"url": "https://youtu.be/RAT8CgZWR-k&t=6918s",
+				"exception_joy": false
+			}
+		]
 	}
 ]
