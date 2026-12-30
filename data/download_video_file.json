@@ -686,5 +686,13 @@
 		"video_url": "https://www.youtube.com/watch?v=Xkr-grmkmoY",
 		"video_image": "https://i.ytimg.com/vi/Xkr-grmkmoY/hqdefault.jpg",
 		"video_option": "通常"
+	},
+	{
+		"video_id": "V087",
+		"name": "洗脳",
+		"video_setting": "youtube",
+		"video_url": "https://www.youtube.com/watch?v=K-E_T3aF9E0",
+		"video_image": "https://i.ytimg.com/vi/K-E_T3aF9E0/hqdefault.jpg",
+		"video_option": "通常"
 	}
 ]
